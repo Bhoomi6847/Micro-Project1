@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-Cycle Recycling Guide</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#f4f1e9;color:#202a28;font-family:Arial}
+.layout{display:grid;grid-template-columns:240px 1fr}
+.sidebar{position:sticky;top:0;height:100vh;padding:30px 22px;border-right:1px solid #d8d5cb}
+.logo{font:bold 32px Georgia;margin-bottom:35px}
+.logo span,h1 span{color:#a94e3d}
+.sidebar a{display:block;text-decoration:none;color:#46504b;padding:12px;font-size:13px;border-radius:5px}
+.sidebar a:hover{background:#e4e2d8}
+main{min-width:0}
+.topbar{padding:25px 6%;border-bottom:1px solid #d8d5cb;letter-spacing:2px;font-size:12px}
+section{padding:65px 8%;border-bottom:1px solid #d8d5cb;scroll-margin-top:20px}
+.tag{color:#a94e3d;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+h1,h2,h3{font-family:Georgia;font-weight:normal}
+h1{font-size:clamp(45px,7vw,85px);line-height:1}
+h2{font-size:48px}
+p{color:#68716b;line-height:1.7;font-size:14px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.hero-art{background:#e2e8dc;border-radius:50% 50% 5px 5px;min-height:300px;display:grid;place-items:center;font-size:100px}
+button{background:#a94e3d;color:white;border:0;padding:13px 20px;cursor:pointer;border-radius:3px}
+button:hover{opacity:.85}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#183d3b;color:white;padding:30px 8%;gap:20px}
+.stats strong{display:block;font:35px Georgia}
+.stats small{font-size:10px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+.card{background:#fffdf7;border:1px solid #d8d5cb;padding:22px}
+.emoji{font-size:30px}
+.card h3{font-size:21px}
+.calculator{background:#e8e9df;padding:25px}
+input[type=number],input[type=text]{width:100%;padding:12px;margin:8px 0 15px;border:1px solid #ccc;background:#fffdf7}
+.result{background:#183d3b;color:white;padding:20px;margin-top:15px}
+.result strong{font:35px Georgia}
+.ladder{display:grid;gap:12px;margin-top:25px}
+.step{padding:20px;display:flex;align-items:center;gap:25px;background:#e2e9dc;border:1px solid #d8d5cb}
+.step:nth-child(2){background:#e9e8dc}
+.step:nth-child(3){background:#eee4d8}
+.step:nth-child(4){background:#ead8d2}
+.step strong{font:25px Georgia;color:#a94e3d}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.check{padding:18px;background:#fffdf7;border:1px solid #d8d5cb;font-size:13px}
+.quiz{background:#183d3b;color:white;padding:30px;max-width:700px}
+.quiz p{color:white}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.options button{background:transparent;border:1px solid #8ca69a;text-align:left}
+.feedback{margin-top:15px;color:#f1d6a6}
+footer{padding:30px;color:#68716b;font-size:12px}
+@media(max-width:800px){
+.layout{grid-template-columns:1fr}
+.sidebar{position:relative;height:auto}
+.sidebar nav{display:flex;overflow-x:auto}
+.sidebar a{white-space:nowrap}
+.hero{grid-template-columns:1fr}
+.cards{grid-template-columns:repeat(2,1fr)}
+.stats{grid-template-columns:1fr}
+}
+@media(max-width:500px){
+.cards,.checklist,.options{grid-template-columns:1fr}
+h2{font-size:36px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<div class="logo">e<span>·</span>cycle</div>
+<nav>
+<a href="#home">01 The big picture</a>
+<a href="#gadgets">02 Electronic waste</a>
+<a href="#calculator">03 Waste calculator</a>
+<a href="#ladder">04 Recycling ladder</a>
+<a href="#before">05 Before recycling</a>
+<a href="#guide">06 Recycling guide</a>
+<a href="#quiz">07 Take a quiz</a>
+</nav>
+</aside>
+<main>
+<div class="topbar">THE E-WASTE FIELD GUIDE</div>
+
+<section id="home">
+<div class="tag">A little less waste, a lot more value</div>
+<div class="hero">
+<div>
+<h1>That drawer of old gadgets is a <span>mine.</span></h1>
+<p>Old phones, tangled chargers and forgotten electronics are not just clutter. They hold materials that can be recovered, reused and given another life.</p>
+<a href="#ladder"><button>Find your next step ↗</button></a>
+</div>
+<div class="hero-art">♻️</div>
+</div>
+</section>
+
+<div class="stats">
+<div><strong>62M</strong><small>TONNES OF E-WASTE GENERATED</small></div>
+<div><strong>7.8 kg</strong><small>AVERAGE E-WASTE PER PERSON</small></div>
+<div><strong>22.3%</strong><small>FORMALLY RECYCLED IN 2022</small></div>
+</div>
+
+<section id="gadgets">
+<div class="tag">01 / The usual suspects</div>
+<h2>What's hiding in your drawer?</h2>
+<p>Recognise your unused electronic devices before deciding what to do with them.</p>
+<div class="cards">
+<div class="card"><div class="emoji">📱</div><h3>Phones & tablets</h3><p>Old phones, tablets and e-readers.</p></div>
+<div class="card"><div class="emoji">💻</div><h3>Computers</h3><p>Laptops, desktops and keyboards.</p></div>
+<div class="card"><div class="emoji">🔌</div><h3>Cables</h3><p>Chargers, adapters and wires.</p></div>
+<div class="card"><div class="emoji">🎧</div><h3>Audio devices</h3><p>Headphones and speakers.</p></div>
+<div class="card"><div class="emoji">📷</div><h3>Cameras</h3><p>Digital cameras and webcams.</p></div>
+<div class="card"><div class="emoji">⌚</div><h3>Wearables</h3><p>Smartwatches and fitness bands.</p></div>
+</div>
+</section>
+
+<section id="calculator">
+<div class="tag">02 / Personal check</div>
+<h2>What's your drawer adding up to?</h2>
+<p>Enter the number of electronic items you have.</p>
+<div class="calculator">
+<label>Phones</label><input type="number" id="phones" min="0" value="2">
+<label>Laptops / Tablets</label><input type="number" id="laptops" min="0" value="1">
+<label>Chargers / Cables</label><input type="number" id="chargers" min="0" value="3">
+<label>Other gadgets</label><input type="number" id="other" min="0" value="2">
+<button onclick="calculate()">Calculate my waste</button>
+<div class="result">
+<div>Your drawer estimate</div>
+<strong id="total">8 items</strong>
+<p id="message">Let's give these devices another life!</p>
+</div>
+</div>
+</section>
+
+<section id="ladder">
+<div class="tag">03 / Make a better choice</div>
+<h2>The recycling ladder</h2>
+<p>Follow these four steps to reduce electronic waste.</p>
+<div class="ladder">
+<div class="step"><strong>01</strong><div><h3>Refuse</h3><p>Think before purchasing a new device.</p></div></div>
+<div class="step"><strong>02</strong><div><h3>Reduce</h3><p>Avoid unnecessary upgrades and purchases.</p></div></div>
+<div class="step"><strong>03</strong><div><h3>Reuse & Repair</h3><p>Repair, donate or pass on working devices.</p></div></div>
+<div class="step"><strong>04</strong><div><h3>Recycle</h3><p>Use authorised e-waste collection centres.</p></div></div>
+</div>
+</section>
+
+<section id="before">
+<div class="tag">04 / Before you recycle</div>
+<h2>Give your device a safe send-off.</h2>
+<p>Complete this checklist before recycling your electronics.</p>
+<div class="checklist">
+<label class="check"><input type="checkbox"> Back up important files.</label>
+<label class="check"><input type="checkbox"> Sign out of accounts.</label>
+<label class="check"><input type="checkbox"> Erase personal data.</label>
+<label class="check"><input type="checkbox"> Remove SIM cards.</label>
+<label class="check"><input type="checkbox"> Handle batteries safely.</label>
+<label class="check"><input type="checkbox"> Find an authorised recycler.</label>
+</div>
+</section>
+
+<section id="guide">
+<div class="tag">05 / Find the right next step</div>
+<h2>Recycling guide</h2>
+<p>Search for an electronic item to see how it should be handled.</p>
+<input type="text" id="search" placeholder="Search an item..." oninput="searchItems()">
+<div class="cards" id="guideItems"></div>
+</section>
+
+<section id="quiz">
+<div class="tag">06 / Knowledge check</div>
+<h2>Test what you know!</h2>
+<p>Answer questions about electronic waste and recycling.</p>
+<div class="quiz">
+<h3 id="question">Loading question...</h3>
+<div class="options" id="options"></div>
+<div class="feedback" id="feedback"></div>
+<button onclick="nextQuestion()">Next question →</button>
+</div>
+</section>
+
+<footer>E-CYCLE | A student guide to responsible electronics use.</footer>
+</main>
+</div>
+
+<script>
+// WASTE CALCULATOR
+function calculate(){
+let total=["phones","laptops","chargers","other"].reduce((sum,id)=>sum+(Number(document.getElementById(id).value)||0),0);
+document.getElementById("total").innerText=total+" items";
+document.getElementById("message").innerText=total===0?"Your drawer is clear!":total<5?"Consider repairing or reusing your devices.":"You can make a difference by recycling responsibly!";
+}
+
+// RECYCLING GUIDE
+const items=[
+["Mobile Phone","Reuse, trade in or recycle through an authorised centre."],
+["Laptop","Repair, donate or recycle responsibly."],
+["Tablet","Donate if working or recycle."],
+["Charger","Collect with electronic accessories."],
+["Headphones","Repair, reuse or recycle."],
+["Keyboard","Recycle through an e-waste centre."],
+["Mouse","Collect with small electronic waste."],
+["Monitor","Use an authorised collection centre."],
+["Printer","Check manufacturer take-back options."],
+["Television","Arrange authorised e-waste collection."],
+["Power Bank","Use a suitable battery collection point."],
+["Battery","Use a designated battery collection point."],
+["Smartwatch","Erase personal data and recycle."],
+["Camera","Reuse or recycle responsibly."],
+["USB Cable","Collect with electronic cables."],
+["Speaker","Repair, donate or recycle."],
+["Router","Check provider take-back options."],
+["Hard Drive","Erase personal data before recycling."],
+["Game Console","Repair, trade in or recycle."],
+["Electric Toothbrush","Use an appropriate e-waste collection point."],
+["Hair Dryer","Repair or recycle as electrical equipment."],
+["LED Bulb","Use a designated collection point."],
+["Calculator","Reuse or recycle."],
+["Drone","Use an authorised e-waste collector."],
+["Webcam","Collect with small electronic waste."],
+["Microphone","Repair, donate or recycle."],
+["Smart Light","Recycle as electronic waste."],
+["Digital Clock","Reuse or recycle."],
+["Fitness Band","Use an electronics collection point."],
+["Electric Fan","Repair or recycle."]
+];
+
+function displayItems(list){
+document.getElementById("guideItems").innerHTML=list.map(item=>`<div class="card"><h3>${item[0]}</h3><p>${item[1]}</p></div>`).join("");
+}
+
+function searchItems(){
+let value=document.getElementById("search").value.toLowerCase();
+displayItems(items.filter(item=>item.join(" ").toLowerCase().includes(value)));
+}
+displayItems(items);
+
+// RANDOM QUIZ
+const questions=[
+{q:"What does e-waste mean?",a:["Electronic waste","Food waste","Paper waste","Plastic waste"],correct:0},
+{q:"What should you do with a working old phone?",a:["Throw it away","Reuse or donate it","Break it","Burn it"],correct:1},
+{q:"Which item is e-waste?",a:["Banana peel","Old charger","Newspaper","Cotton"],correct:1},
+{q:"What should you do before recycling a phone?",a:["Erase personal data","Share your password","Do nothing","Break the screen"],correct:0},
+{q:"Which is the best first step?",a:["Recycle immediately","Refuse unnecessary purchases","Throw away","Buy more"],correct:1},
+{q:"Where should electronics be recycled?",a:["Roadside","Regular bin","Authorised collection centre","River"],correct:2},
+{q:"Why should batteries be collected separately?",a:["They need special handling","They are paper","They are food waste","They disappear"],correct:0}
+];
+
+let current=0,quizOrder=[];
+
+function shuffle(array){
+return [...array].sort(()=>Math.random()-.5);
+}
+
+function startQuiz(){
+quizOrder=shuffle(questions);
+current=0;
+showQuestion();
+}
+
+function showQuestion(){
+let q=quizOrder[current];
+document.getElementById("question").innerText=q.q;
+document.getElementById("feedback").innerText="";
+let options=shuffle(q.a.map((text,index)=>({text,correct:index===q.correct})));
+document.getElementById("options").innerHTML=options.map(o=>`<button onclick="checkAnswer(this,${o.correct})">${o.text}</button>`).join("");
+}
+
+function checkAnswer(button,correct){
+document.querySelectorAll("#options button").forEach(btn=>btn.disabled=true);
+document.getElementById("feedback").innerText=correct?"Correct! Great job.":"Not quite! Try learning more about e-waste.";
+}
+
+function nextQuestion(){
+if(++current>=quizOrder.length)startQuiz();
+else showQuestion();
+}
+
+startQuiz();
+</script>
+</body>
+</html>
